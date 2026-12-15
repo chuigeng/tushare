@@ -17,9 +17,11 @@ describe("fund", () => {
       "index_name",
       "exchange",
       "mgr_name",
+      "etflof",
     ]);
     console.log(values);
     expect(values.length).toBeGreaterThan(0);
+    expect(values[0]).toHaveProperty("etflof");
   });
 
   it("etf_share_size", async () => {

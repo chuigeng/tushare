@@ -14,8 +14,8 @@ import {
  */
 export class Fund extends API {
   /**
-   * ETF 基础信息。
-   * https://tushare.pro/document/2?doc_id=385
+   * 获取 ETF 基础信息。区分 ETF 和 LOF 时，请在 fields 中加入 etflof，默认不返回该字段。
+   * @see https://tushare.pro/document/2?doc_id=385
    */
   public async etfBasic<K extends keyof EtfBasicResponse>(
     params?: EtfBasicParams,

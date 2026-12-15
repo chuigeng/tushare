@@ -21,7 +21,10 @@ export interface EtfBasicResponse {
   mgr_name: string | null;
   custod_name: string | null;
   mgt_fee: number | null;
+  /** 基金投资通道（境内、QDII）。 */
   etf_type: string | null;
+  /** 基金类型，需在 fields 中显式指定 etflof。 */
+  etflof?: "ETF" | "LOF" | null;
 }
 
 export interface EtfShareSizeParams {
